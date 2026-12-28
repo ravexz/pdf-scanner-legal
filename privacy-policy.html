@@ -32,14 +32,15 @@
 <body>
 
 <h1>Privacy Policy for PDF Scanner</h1>
-<p class="updated">Last updated: 2026-08-16</p>
+<p class="updated">Last updated: 2026-12-28</p>
 
 <p>This policy explains what data PDF Scanner ("the app") collects, why, and how you can
 control or delete it.</p>
+<p><strong>Account or data deletion:</strong> <a href="delete-account.html">Request deletion of your PDF Scanner account and associated data</a>, even if you no longer have the app.</p>
 
 <h2>Who this policy is for</h2>
-<p>PDF Scanner is developed by <strong>OrbitApps</strong> ("we", "us"). Contact us at
-<strong>ronkdy1@gmail.com</strong> with any privacy questions or requests.</p>
+<p>PDF Scanner is published by <strong>OrbitApp Developers</strong> (OrbitApps) ("we", "us"). Contact us at
+<a href="mailto:ronkdy1@gmail.com">ronkdy1@gmail.com</a> with any privacy questions or requests.</p>
 
 <h2>What we collect</h2>
 <ul>
@@ -54,44 +55,65 @@ control or delete it.</p>
     signing in.</li>
   <li><strong>Synced documents.</strong> If you enable cloud sync (off by default), your scanned pages
     and generated PDFs are uploaded to your private, per-account cloud storage so you can
-    access them across devices. Access is restricted to your account (see "How your data
-    is protected" below).</li>
+    access them across devices. This can include sensitive information you choose to scan,
+    document/page metadata and generated image/PDF files. Do not enable sync for documents you
+    do not want uploaded. Cloud sync is associated with your account.</li>
   <li><strong>Purchase information.</strong> Subscriptions and one-time purchases are processed by our
     payments partner, RevenueCat, and by Google Play Billing. RevenueCat receives your
     purchase/transaction history and, if you're signed in, links it to your account
-    identifier so your entitlement is preserved across devices.</li>
+    identifier so your entitlement is preserved across devices. Purchase history, product and
+    transaction identifiers, and IP-derived country may be processed for purchase management,
+    entitlement and service analytics. The Google Play store handles payment and billing;
+    account deletion does not itself cancel a subscription or issue a refund.</li>
   <li><strong>Advertising data.</strong> Free-tier use of the app shows ads served by Google AdMob.
-    AdMob collects your advertising ID and device/usage signals to serve and measure ads.
-    You can see and reset your advertising ID, or opt out of personalised ads, in your
-    device's Google settings.</li>
+    AdMob and Google consent tools may process approximate location derived from IP address,
+    app interactions, diagnostic and performance information, device and advertising identifiers
+    and other signals for advertising, measurement, analytics and fraud prevention. Google may
+    collect and share these signals. Advertising and consent choices depend on region and settings;
+    you may reset or delete the advertising ID or adjust personalization in your device settings.
+    These controls do not necessarily stop all processing.</li>
   <li><strong>Crash and diagnostic data.</strong> We use Firebase Crashlytics to automatically collect
-    crash reports and basic device diagnostics (device model, OS version, app version) to
-    help us fix bugs. This does not include your scanned document content.</li>
+    crash stack traces, relevant app state, device/app metadata and installation identifiers to
+    help us fix bugs. Firebase Installations and Sessions also process app-instance identifiers,
+    session timing and usage/performance metrics. ML Kit processes input images and recognized text
+    on-device, while its SDKs can collect device/app and usage/performance diagnostics for service
+    quality and misuse prevention. Optional cloud sync is a separate upload of document content.</li>
 </ul>
-<p>We do not collect location, contacts, or any data beyond what's described above, and we
-do not sell your data to third parties.</p>
+<p>Document processing on your device is distinct from optional cloud sync and the diagnostic,
+ advertising and purchase SDK processing described above. IP-derived approximate location may be
+ processed by these providers.</p>
 
 <h2>How your data is protected</h2>
 <ul>
-  <li>Each account's documents and files are isolated at the database and storage level —
-    your data is not accessible to other users.</li>
-  <li>Your authentication session is stored encrypted on your device.</li>
-  <li>Scanned documents and your session are excluded from Android's automatic cloud backup.</li>
+  <li>Cloud documents and files are intended to be scoped to the signed-in account. Use a private
+    account and device, and do not share your access credentials.</li>
+  <li>Authentication credentials for the cloud account are handled by Supabase. Keep your device and account protected.</li>
+  <li>Files exported to other apps, your gallery or other devices are subject to the storage and
+    backup settings of those locations. Do not assume deleting an app account erases exported copies.</li>
 </ul>
 
 <h2>Your controls</h2>
 <ul>
   <li><strong>Delete individual documents</strong> at any time from the app's library. This removes the
     document from your device. If the document was previously synced to the cloud (cloud
-    sync enabled), the cloud copy is removed when you delete your account (below); it is
-    not yet removed individually when you delete just the local copy.</li>
-  <li><strong>Delete your entire account</strong> from <strong>Settings → Delete Account</strong>. This immediately
-    and permanently deletes your account, all synced documents, and all associated cloud
-    storage files, and wipes local data on the device you deleted it from. This action
-    cannot be undone.</li>
-  <li><strong>Sign out</strong> at any time from <strong>Settings</strong>; your documents remain synced to your
-    account for when you sign back in.</li>
+    sync enabled), the cloud copy may remain when you delete just the local copy. Use the account deletion
+    request route below for account-associated cloud data.</li>
+  <li><strong>Request deletion of your account and associated data</strong> from Settings → Delete Account
+    or the <a href="delete-account.html">external account-deletion request page</a>. You do not need to
+    reinstall the app to send a request. Account ownership must be verified, and support can confirm
+    the completed action and identify any required retained records. Deleting an account does not
+    automatically cancel a Google Play subscription or erase copies you exported elsewhere.</li>
+  <li><strong>Sign out</strong> at any time from <strong>Settings</strong>; signing out is not a deletion request and does not remove previously synced data.</li>
 </ul>
+
+<h2 id="data-retention">Retention and data deletion</h2>
+<p>You may request deletion of your account and account-associated cloud information, including
+ synced documents, and the associated processor records for which deletion can be requested.
+ We must verify account ownership before deletion. Some payment, fraud-prevention, security or
+ regulatory records may need to be retained where a legitimate requirement applies; the deletion
+ response should describe the data retained, reason and retention period. Google Play manages store
+ billing records. Account deletion is not a refund or subscription cancellation. Details of the
+ external request and subscription management are on our <a href="delete-account.html">account-deletion page</a>.</p>
 
 <h2>Third-party services we use</h2>
 <ul>
@@ -104,7 +126,7 @@ do not sell your data to third parties.</p>
     <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a>.</li>
   <li><strong>RevenueCat</strong> (subscription and purchase management) — see
     <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</li>
-  <li><strong>Firebase Crashlytics</strong> (crash reporting) — see
+  <li><strong>Firebase Crashlytics, Installations and Sessions</strong> (crash reporting and service metrics) — see
     <a href="https://firebase.google.com/support/privacy">Firebase's privacy policy</a>.</li>
 </ul>
 
